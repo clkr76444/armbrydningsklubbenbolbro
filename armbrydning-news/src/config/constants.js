@@ -1,4 +1,7 @@
-export const ADMIN_UID = "OT3NVoOeWMe2AROEUqaquMXTUnJ3";
+export const ADMIN_UIDS = [
+  "OT3NVoOeWMe2AROEUqaquMXTUnJ3",
+  "rDXdx8WY3zgFOaQFRDOcQkuYyrm1",
+];
 
 const FIREBASE_DB_URL =
   "https://armbrydning-news-default-rtdb.europe-west1.firebasedatabase.app";

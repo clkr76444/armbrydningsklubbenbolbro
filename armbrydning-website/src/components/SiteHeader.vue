@@ -55,7 +55,7 @@ onUnmounted(() => {
     <div class="site-header__inner">
       <!-- Logoet leder til forsiden -->
       <RouterLink to="/" class="site-logo">
-        <img :src="logo" alt="Armbrydning Odense logo" width="60" height="60" />
+        <img :src="logo" alt="Armbrydning Odense logo" width="90" height="90" />
       </RouterLink>
 
       <!-- Desktop-navigation -->
@@ -126,7 +126,7 @@ onUnmounted(() => {
 
   img {
     display: block;
-    width: 60px;
+    width: 90px;
     height: auto;
   }
 }

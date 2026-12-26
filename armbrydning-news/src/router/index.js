@@ -1,7 +1,7 @@
 import { createRouter, createWebHistory } from "vue-router";
 import NewsView from "../views/NewsView.vue";
 import { auth } from "../firebase";
-import { ADMIN_UID } from "../config/constants";
+import { ADMIN_UIDS } from "../config/constants";
 
 const router = createRouter({
   history: createWebHistory(),
@@ -56,7 +56,7 @@ router.beforeEach(async (to) => {
   await auth.authStateReady();
 
   // Kontroller, om brugeren er den godkendte administrator
-  if (auth.currentUser?.uid !== ADMIN_UID) {
+  if (!ADMIN_UIDS.includes(auth.currentUser?.uid)) {
     return {
       name: auth.currentUser ? "news" : "login",
     };

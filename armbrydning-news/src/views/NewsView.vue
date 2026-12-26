@@ -6,7 +6,7 @@ import { auth } from "../firebase";
 import { onAuthStateChanged } from "firebase/auth";
 import { getToken } from "firebase/app-check";
 import { appCheck } from "../firebase";
-import { ADMIN_UID, getNewsUrl, getNewsItemUrl } from "../config/constants";
+import { ADMIN_UIDS, getNewsUrl, getNewsItemUrl } from "../config/constants";
 
 const router = useRouter();
 
@@ -21,7 +21,7 @@ const deleteError = ref("");
 const imageAlt = ref("");
 
 const unsubscribe = onAuthStateChanged(auth, (user) => {
-  isAdmin.value = user?.uid === ADMIN_UID;
+  isAdmin.value = ADMIN_UIDS.includes(user?.uid);
 });
 
 onUnmounted(unsubscribe);

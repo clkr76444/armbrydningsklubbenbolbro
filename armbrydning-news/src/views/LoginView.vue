@@ -1,7 +1,7 @@
 <script setup>
 import { ref } from "vue";
 import { signInWithEmailAndPassword, signOut } from "firebase/auth";
-import { ADMIN_UID } from "../config/constants";
+import { ADMIN_UIDS } from "../config/constants";
 import { auth } from "../firebase";
 
 // Formularens værdier
@@ -24,7 +24,7 @@ function logIn() {
       const user = userCredential.user;
 
       // Kontrollerer om brugeren er administrator
-      if (user.uid !== ADMIN_UID) {
+      if (!ADMIN_UIDS.includes(user.uid)) {
         await signOut(auth);
         errorMessage.value = "Du har ikke adgang til administrationen.";
         password.value = "";

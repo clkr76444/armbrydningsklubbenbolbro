@@ -12,7 +12,7 @@ import { resetMapConsent } from '../composables/mapConsent'
       <div class="site-footer__main">
         <!-- Logo -->
         <RouterLink to="/" class="site-footer__logo">
-          <img :src="logo" alt="Armbrydning Odense" width="60" height="60" />
+          <img :src="logo" alt="Armbrydning Odense" width="90" height="90" />
         </RouterLink>
 
         <!-- Træningstider -->
@@ -116,7 +116,7 @@ import { resetMapConsent } from '../composables/mapConsent'
 
   img {
     display: block;
-    width: 100px;
+    width: 150px;
     height: auto;
   }
 }
@@ -293,7 +293,7 @@ import { resetMapConsent } from '../composables/mapConsent'
     margin-bottom: 0;
 
     img {
-      width: 200px;
+      width: 300px;
     }
   }
 
@@ -319,7 +319,7 @@ import { resetMapConsent } from '../composables/mapConsent'
     align-self: center;
 
     img {
-      width: 180px;
+      width: 270px;
     }
   }
 }
